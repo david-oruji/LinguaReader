@@ -50,4 +50,5 @@ export const SUPPORTED_LANGUAGES = [
     { code: 'ar', name: 'Arabic' },
     { code: 'el', name: 'Greek' },
     { code: 'bg', name: 'Bulgarian' },
+    { code: 'fa', name: 'Persian' },
 ];
